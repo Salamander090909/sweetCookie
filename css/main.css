@@ -1,0 +1,386 @@
+body {
+    width: 100%;
+    margin: 0;
+    background-color: rgb(229, 233, 222);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.wrapper {
+    width: 70%;
+    display: flex;
+    flex-direction: row;
+    gap: 0.7rem;
+    justify-content: center;
+}
+
+nav {
+    display: flex;
+    width: 60%;
+    height: 5rem;
+    justify-content: center;
+    gap: 30%;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 5rem;
+}
+
+li {
+    white-space: nowrap;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.leftbox {
+    display: flex;
+    flex-direction: column;
+    width: 70%;
+    height: auto;
+    gap: 0.7rem;
+}
+
+.sweet {
+    background-color: rgb(244, 188, 100);
+    height: 35rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.prisSirkel {
+    border: 1px solid transparent;
+    padding: 10px;
+    background-color: rgb(36, 96, 76);
+    display: flex;
+    height: 5rem;
+    width: 7rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    rotate: calc(-15deg);
+    position: absolute;
+    z-index: 10;
+}
+
+.pris p:nth-child(1) {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    width: 100%;
+    font-weight: 200;
+}
+
+.pris p {
+    color: rgb(244, 188, 100);
+    width: 4ch;
+    overflow-wrap: break-word;
+    font-family: DynaPuff;
+    font-size: 40px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.pris {
+    text-align: center;
+    rotate: calc(15deg);
+}
+
+.kjeksbilde {
+    height: 100%;
+    display: flex;
+    position: absolute;
+    z-index: 5;
+}
+
+.kjeksbilde img {
+    height: 80%;
+}
+
+.sweetText {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+    position: relative;
+}
+
+.sweet h1 {
+    font-family: DynaPuff;
+    width: 6ch;
+    overflow-wrap: break-word;
+    font-size: 170px;
+    color: white;
+    margin: 0;
+    line-height: 150px;
+}
+
+.trippelIcons {
+    width: 100%;
+    height: 100px;
+    position: absolute;
+    bottom: 15px;
+    justify-content: center;
+    padding: 0;
+}
+
+.trippelIcons ul {
+    display: flex;
+    list-style: none;
+    margin: 40px;
+    padding: 0;
+    justify-content: space-between;
+    
+}
+
+.sweetIcons {
+    height: 40px;
+}
+
+.sweetIcons img {
+    height: 100%;
+}
+
+.trippelIcons li {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.top5 {
+    height: 20rem;
+    background-color: white;
+}
+
+.school {
+    height: 21rem;
+    background-color: rgb(137, 190, 225);
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    display: flex;
+}
+
+.kokkBilde {
+    display: flex;
+    width: 100%;
+    position: absolute;
+    justify-content: center;
+    top: 49%;
+    z-index: 0;
+}
+
+.kokkBilde img {
+    width: 40%;
+}
+
+.schoolText h1 {
+    font-family: DynaPuff;
+    font-size: 50px;
+    margin: 0;
+
+}
+
+.rotateText {
+    color: white;
+    font-family: DynaPuff;
+    width: 4ch;
+    padding: 2rem 0 0 3rem;
+    rotate: calc(-10deg);
+}
+
+.expImg {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height: 40px;
+    width: 40px;
+    background-color: white;
+    border-radius: 19px;
+    background-color: rgb(244, 188, 100);
+}
+
+.explore img {
+    height: 50%;
+    padding: 10px;
+}
+
+.schoolText p {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.schoolText {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 2rem;
+}
+
+.explore {
+    display: flex;
+    z-index: 1;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.expText {
+    color: rgb(244, 188, 100);
+    background-color: black;
+    font-family: DynaPuff;
+    width: fit-content;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px 30px 10px 30px;
+}
+
+
+.everybody {
+    height: 32rem;
+    background-color: rgb(238, 148, 87);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    position: relative;
+}
+
+.everybody h1 {
+    font-family: DynaPuff;
+    padding: 1.5rem;
+    font-size: 50px;
+}
+
+.piePrisSirkel {
+    border: 1px solid transparent;
+    padding: 10px;
+    background-color: rgb(36, 96, 76);
+    height: 3rem;
+    width: 5rem;
+    top: 10rem;
+    left: 15rem;
+    border-radius: 50%;
+    rotate: calc(-15deg);
+    position: absolute;
+    z-index: 5;
+}
+
+#piePris p {
+    color: rgb(244, 188, 100);
+    font-family: DynaPuff;
+    font-size: 40px;
+    margin: 0;
+    position: absolute;
+    font-weight: 900;
+    left: 0.7rem;
+}
+
+#piePris {
+    text-align: center;
+    rotate: calc(15deg);
+}
+
+.imgText {
+    width: 25ch;
+    position: absolute;
+    bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.pieImg {
+    height: 40%;
+    z-index: 1;
+}
+
+.pieImg img {
+    height: 100%;
+}
+
+.rightbox {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    gap: 0.7rem;    
+
+}
+
+.sweet, .top5, .school, .everybody {
+    border: 1px solid transparent;
+    border-radius: 3rem;
+}
+
+.top5 h1 {
+    font-family: DynaPuff;
+    font-size: 50px;
+    width: 5ch;
+    padding-left: 50px;
+
+}
+
+.top5 {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.productList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.honey, .melon {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    list-style: none;
+}
+
+
+
+.honey li span, .melon li span {
+    font-weight: bold;
+}
+
+.honeyBunImg, .melonBunImg {
+    height: 40px;
+    border: 1px solid transparent;
+    background-color: #89BCDF;
+    padding: 10px;
+    border-radius: 26px;
+}
+
+.honeyBunImg img, .melonBunImg img {
+    height: 100%;
+}
+
+.honey li:nth-child(5), .melon li:nth-child(5) {
+    border: 1px solid transparent;
+    background-color: #255F4C;
+    padding: 3px 15px 3px 15px;
+    border-radius: 50%;
+    rotate: calc(-105deg);
+}
+
+.honey li:nth-child(5) p, .melon li:nth-child(5) p {
+    rotate: calc(105deg);
+    font-size: 15px;
+    color: rgb(244, 188, 100);
+}
+
+.line {
+    border: 1px solid #DEDEDE;
+
+}
+
+@font-face {
+    font-family: DynaPuff;
+    src: url(/DynaPuff/DynaPuff-VariableFont_wdth\,wght.ttf);
+}
