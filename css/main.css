@@ -25,10 +25,30 @@ nav {
     align-items: center;
 }
 
-nav ul {
+nav div {
     display: flex;
     list-style: none;
     gap: 5rem;
+}
+
+.cartSirkel{
+    border: 1px solid transparent;
+    padding: 15px;
+    background-color: rgb(36, 96, 76);
+    align-items: center;
+    justify-content: center;
+    height: 2rem;
+    width: 4rem;
+    border-radius: 50%;
+    rotate: calc(-15deg);
+    z-index: 10;
+}
+
+.cartSirkel h1 {
+    font-family: DynaPuff;
+    font-size: 20px;
+    color: rgb(244, 188, 100);
+    rotate: calc(15deg);
 }
 
 li {
@@ -137,11 +157,32 @@ li {
     margin: 40px;
     padding: 0;
     justify-content: space-between;
+    align-items: center;
     
+}
+
+.trippelIcons li:nth-child(2) {
+    font-size: 50px;
+    color: white;
+    font-family: DynaPuff;
+    font-weight: 900;
 }
 
 .sweetIcons {
     height: 40px;
+    border: 2px solid white;
+    padding: 5px;
+    border-radius: 22px;
+}
+
+.icons {
+    display: flex;
+    gap: 20px;
+}
+
+.icons li:nth-child(2), .icons li:nth-child(3) {
+    background-color: #F8d296;
+    border: 1px solid transparent;
 }
 
 .sweetIcons img {
@@ -150,6 +191,7 @@ li {
 
 .trippelIcons li {
     font-family: 'Courier New', Courier, monospace;
+    height: 40;
 }
 
 .top5 {
