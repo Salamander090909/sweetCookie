@@ -1,7 +1,23 @@
+:root {
+    --background: rgb(229, 233, 222);
+    --mainBoxBackground: rgb(244, 188, 100);
+    --boxGap: 0.7rem;
+    --pTextFont: 'Courier New', Courier, monospace;
+    --schoolColor: rgb(137, 190, 225);
+    --priceColor: #255F4C;
+    --littleH1: 50px;
+}
+
+@font-face {
+    font-family: DynaPuff;
+    src: url("../DynaPuff/Dynapuff.ttf");
+}
+
+
 body {
     width: 100%;
     margin: 0;
-    background-color: rgb(229, 233, 222);
+    background-color: var(--background);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -12,7 +28,7 @@ body {
     width: 70%;
     display: flex;
     flex-direction: row;
-    gap: 0.7rem;
+    gap: var(--boxGap);
     justify-content: center;
 }
 
@@ -34,7 +50,7 @@ nav div {
 .cartSirkel{
     border: 1px solid transparent;
     padding: 15px;
-    background-color: rgb(36, 96, 76);
+    background-color: var(--priceColor);
     align-items: center;
     justify-content: center;
     height: 2rem;
@@ -47,13 +63,13 @@ nav div {
 .cartSirkel h1 {
     font-family: DynaPuff;
     font-size: 20px;
-    color: rgb(244, 188, 100);
+    color: var(--mainBoxBackground);
     rotate: calc(15deg);
 }
 
 li {
     white-space: nowrap;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: var(--pTextFont);
 }
 
 .leftbox {
@@ -61,11 +77,11 @@ li {
     flex-direction: column;
     width: 70%;
     height: auto;
-    gap: 0.7rem;
+    gap: var(--boxGap);
 }
 
 .sweet {
-    background-color: rgb(244, 188, 100);
+    background-color: var(--mainBoxBackground);
     height: 35rem;
     position: relative;
     display: flex;
@@ -77,7 +93,7 @@ li {
 .prisSirkel {
     border: 1px solid transparent;
     padding: 10px;
-    background-color: rgb(36, 96, 76);
+    background-color: var(--priceColor);
     display: flex;
     height: 5rem;
     width: 7rem;
@@ -90,14 +106,14 @@ li {
 }
 
 .pris p:nth-child(1) {
-    font-family: 'Courier New', Courier, monospace;
+    font-family: var(--pTextFont);
     font-size: 15px;
     width: 100%;
     font-weight: 200;
 }
 
 .pris p {
-    color: rgb(244, 188, 100);
+    color: var(--mainBoxBackground);
     width: 4ch;
     overflow-wrap: break-word;
     font-family: DynaPuff;
@@ -162,7 +178,7 @@ li {
 }
 
 .trippelIcons li:nth-child(2) {
-    font-size: 50px;
+    font-size: var(--littleH1);
     color: white;
     font-family: DynaPuff;
     font-weight: 900;
@@ -190,7 +206,7 @@ li {
 }
 
 .trippelIcons li {
-    font-family: 'Courier New', Courier, monospace;
+    font-family: var(--pTextFont);
     height: 40;
 }
 
@@ -201,7 +217,7 @@ li {
 
 .school {
     height: 21rem;
-    background-color: rgb(137, 190, 225);
+    background-color: var(--schoolColor);
     position: relative;
     overflow: hidden;
     width: 100%;
@@ -223,7 +239,7 @@ li {
 
 .schoolText h1 {
     font-family: DynaPuff;
-    font-size: 50px;
+    font-size: var(--littleH1);
     margin: 0;
 
 }
@@ -244,7 +260,7 @@ li {
     width: 40px;
     background-color: white;
     border-radius: 19px;
-    background-color: rgb(244, 188, 100);
+    background-color: var(--mainBoxBackground);
 }
 
 .explore img {
@@ -253,7 +269,7 @@ li {
 }
 
 .schoolText p {
-    font-family: 'Courier New', Courier, monospace;
+    font-family: var(--pTextFont);
 }
 
 .schoolText {
@@ -274,7 +290,7 @@ li {
 }
 
 .expText {
-    color: rgb(244, 188, 100);
+    color: var(--mainBoxBackground);
     background-color: black;
     font-family: DynaPuff;
     width: fit-content;
@@ -297,13 +313,13 @@ li {
 .everybody h1 {
     font-family: DynaPuff;
     padding: 1.5rem;
-    font-size: 50px;
+    font-size: var(--littleH1);
 }
 
 .piePrisSirkel {
     border: 1px solid transparent;
     padding: 10px;
-    background-color: rgb(36, 96, 76);
+    background-color: var(--priceColor);
     height: 3rem;
     width: 5rem;
     top: 10rem;
@@ -315,7 +331,7 @@ li {
 }
 
 #piePris p {
-    color: rgb(244, 188, 100);
+    color: var(--mainBoxBackground);
     font-family: DynaPuff;
     font-size: 40px;
     margin: 0;
@@ -333,7 +349,7 @@ li {
     width: 25ch;
     position: absolute;
     bottom: 20px;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: var(--pTextFont);
 }
 
 .pieImg {
@@ -349,7 +365,7 @@ li {
     display: flex;
     flex-direction: column;
     width: 30%;
-    gap: 0.7rem;    
+    gap: var(--boxGap);    
 
 }
 
@@ -360,7 +376,7 @@ li {
 
 .top5 h1 {
     font-family: DynaPuff;
-    font-size: 50px;
+    font-size: var(--littleH1);
     width: 5ch;
     padding-left: 50px;
 
@@ -394,7 +410,7 @@ li {
 .honeyBunImg, .melonBunImg {
     height: 40px;
     border: 1px solid transparent;
-    background-color: #89BCDF;
+    background-color: var(--schoolColor);
     padding: 10px;
     border-radius: 26px;
 }
@@ -405,7 +421,7 @@ li {
 
 .honey li:nth-child(5), .melon li:nth-child(5) {
     border: 1px solid transparent;
-    background-color: #255F4C;
+    background-color: var(--priceColor);
     padding: 3px 15px 3px 15px;
     border-radius: 50%;
     rotate: calc(-105deg);
@@ -414,7 +430,7 @@ li {
 .honey li:nth-child(5) p, .melon li:nth-child(5) p {
     rotate: calc(105deg);
     font-size: 15px;
-    color: rgb(244, 188, 100);
+    color: var(--mainBoxBackground)
 }
 
 .line {
@@ -422,7 +438,3 @@ li {
 
 }
 
-@font-face {
-    font-family: DynaPuff;
-    src: url("../DynaPuff/Dynapuff.ttf");
-}
